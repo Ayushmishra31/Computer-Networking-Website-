@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Gallery | NetLearn</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="index.html">NetLearn</a>
+        <button id="burger" aria-label="Open menu">&#9776;</button>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Lessons</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="wrap">
+          <h2>Topology diagram gallery</h2>
+          <p>
+            Select any diagram to view it full size. Gold circles are devices and navy lines are
+            cables.
+          </p>
+          <div class="grid gal" style="margin-top:16px">
+            <figure data-topo="star">
+              <figcaption>Star topology</figcaption>
+            </figure>
+            <figure data-topo="bus">
+              <figcaption>Bus topology</figcaption>
+            </figure>
+            <figure data-topo="ring">
+              <figcaption>Ring topology</figcaption>
+            </figure>
+            <figure data-topo="mesh">
+              <figcaption>Mesh topology</figcaption>
+            </figure>
+            <figure data-topo="tree">
+              <figcaption>Tree topology</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="lb" id="lightbox" aria-live="polite"></div>
+    <footer>
+      <div class="wrap">
+        <p>
+          &copy; 2026 NetLearn, a Computer Networking Learning Website. Quick links: <a
+          href="menu.html">Lessons</a> | <a href="gallery.html">Diagrams</a> | <a
+          href="contact.html">Contact</a>
+        </p>
+      </div>
+    </footer>
+    <button id="top" aria-label="Scroll to top">&#8593;</button>
+    <script src="script.js"></script>
+  </body>
+</html>

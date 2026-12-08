@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Lessons | NetLearn</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="index.html">NetLearn</a>
+        <button id="burger" aria-label="Open menu">&#9776;</button>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Lessons</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="wrap">
+          <h2>Lesson catalog</h2>
+          <div class="tools">
+            <button class="chip on" data-f="all">All</button>
+            <button class="chip" data-f="types">Network types</button>
+            <button class="chip" data-f="devices">Devices</button>
+            <button class="chip" data-f="topologies">Topologies</button>
+            <input id="search" type="search" placeholder="Search lessons, e.g. router" aria-label="Search lessons">
+          </div>
+          <div class="grid" id="items">
+            <div class="card" data-cat="types">
+              <h3>PAN: Personal Area Network</h3>
+              <p>
+                A tiny network around one person, such as a phone linked to earbuds over Bluetooth,
+                reaching about 10 metres.
+              </p>
+              <p class="meta">Beginner, 10 min, Free</p>
+            </div>
+            <div class="card" data-cat="types">
+              <h3>LAN: Local Area Network</h3>
+              <p>
+                Connects computers in one building like a home, school or office, with fast speeds and
+                private ownership.
+              </p>
+              <p class="meta">Beginner, 15 min, Free</p>
+            </div>
+            <div class="card" data-cat="types">
+              <h3>MAN: Metropolitan Area Network</h3>
+              <p>
+                Links multiple LANs across a city, often through fibre rings run by a city council or
+                provider.
+              </p>
+              <p class="meta">Intermediate, 15 min, Free</p>
+            </div>
+            <div class="card" data-cat="types">
+              <h3>WAN: Wide Area Network</h3>
+              <p>
+                Spans countries and continents using leased lines and satellites. The internet is the
+                largest WAN.
+              </p>
+              <p class="meta">Intermediate, 20 min, Free</p>
+            </div>
+            <div class="card" data-cat="devices">
+              <h3>Router</h3>
+              <p>
+                Forwards packets between networks using IP addresses and picks the best path toward the
+                destination.
+              </p>
+              <p class="meta">Beginner, 15 min, Free</p>
+            </div>
+            <div class="card" data-cat="devices">
+              <h3>Switch</h3>
+              <p>
+                Learns the MAC address of each connected device and sends frames only to the correct
+                port.
+              </p>
+              <p class="meta">Beginner, 15 min, Free</p>
+            </div>
+            <div class="card" data-cat="devices">
+              <h3>Wireless access point</h3>
+              <p>
+                Bridges Wi-Fi devices onto the wired network and extends coverage across large rooms or
+                floors.
+              </p>
+              <p class="meta">Beginner, 10 min, Free</p>
+            </div>
+            <div class="card" data-cat="devices">
+              <h3>Firewall</h3>
+              <p>
+                Filters incoming and outgoing traffic against security rules to block unwanted
+                connections.
+              </p>
+              <p class="meta">Intermediate, 20 min, Free</p>
+            </div>
+            <div class="card" data-cat="topologies">
+              <h3>Star topology</h3>
+              <p>
+                Every device connects to a central switch. Easy to expand, but the centre is a single
+                point of failure.
+              </p>
+              <p class="meta">Beginner, 12 min, Free</p>
+            </div>
+            <div class="card" data-cat="topologies">
+              <h3>Bus topology</h3>
+              <p>
+                All devices share one backbone cable. Cheap to build, yet one break can stop the whole
+                network.
+              </p>
+              <p class="meta">Beginner, 12 min, Free</p>
+            </div>
+            <div class="card" data-cat="topologies">
+              <h3>Ring topology</h3>
+              <p>
+                Each device connects to two neighbours, forming a loop where data travels in one
+                direction.
+              </p>
+              <p class="meta">Intermediate, 12 min, Free</p>
+            </div>
+            <div class="card" data-cat="topologies">
+              <h3>Mesh topology</h3>
+              <p>
+                Devices link to many others, so traffic reroutes around failures. Very reliable but
+                costly to cable.
+              </p>
+              <p class="meta">Intermediate, 15 min, Free</p>
+            </div>
+          </div>
+          <p id="none" class="card" style="display:none">
+            No lessons match your search. Try a shorter word or choose All.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>
+          &copy; 2026 NetLearn, a Computer Networking Learning Website. Quick links: <a
+          href="menu.html">Lessons</a> | <a href="gallery.html">Diagrams</a> | <a
+          href="contact.html">Contact</a>
+        </p>
+      </div>
+    </footer>
+    <button id="top" aria-label="Scroll to top">&#8593;</button>
+    <script src="script.js"></script>
+  </body>
+</html>

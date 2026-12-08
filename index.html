@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Home | NetLearn</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="index.html">NetLearn</a>
+        <button id="burger" aria-label="Open menu">&#9776;</button>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Lessons</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="hero">
+        <h1>Learn Computer Networking, Step by Step</h1>
+        <p>
+          Explore network types, devices and topologies through clear lessons, labelled diagrams
+          and short quizzes. Every topic builds on the last, so you can start from zero and finish
+          with a working mental model of how data moves.
+        </p>
+        <a class="btn" href="menu.html">Start learning</a>
+      </div>
+      <section>
+        <div class="wrap">
+          <h2>What you will find here</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>Network types</h3>
+              <p>Compare PAN, LAN, MAN and WAN by size, speed, ownership and typical use.</p>
+            </div>
+            <div class="card">
+              <h3>Network devices</h3>
+              <p>
+                See what routers, switches, access points and firewalls do and where each sits in a
+                network.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Topologies</h3>
+              <p>
+                Study star, bus, ring, mesh and tree layouts with their strengths and weak points.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Diagrams</h3>
+              <p>Open any diagram full size in the gallery to trace how every node connects.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <h2>Featured this week</h2>
+          <div class="slider">
+            <div class="slide active">
+              <h3>Why the star topology dominates offices</h3>
+              <p>
+                One failed cable only disconnects one computer, and adding a device means plugging into
+                the central switch. The trade-off is that the switch itself becomes a single point of
+                failure.
+              </p>
+            </div>
+            <div class="slide">
+              <h3>Routers versus switches</h3>
+              <p>
+                A switch moves frames inside one network using MAC addresses. A router moves packets
+                between networks using IP addresses, which is how your home reaches the internet.
+              </p>
+            </div>
+            <div class="slide">
+              <h3>Mesh networks keep working</h3>
+              <p>
+                Every node links to several others, so traffic simply routes around a broken link. This
+                is why mesh is common in backbones and modern Wi-Fi systems.
+              </p>
+            </div>
+            <button class="arrow prev" aria-label="Previous">&#8249;</button>
+            <button class="arrow next" aria-label="Next">&#8250;</button>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <h2>Test yourself</h2>
+          <div class="card" id="quiz"></div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap">
+          <h2>Quick links</h2>
+          <div class="grid">
+            <a class="btn" href="menu.html">Browse lessons</a>
+            <a class="btn" href="gallery.html">View diagrams</a>
+            <a class="btn" href="about.html">Read the FAQ</a>
+            <a class="btn" href="contact.html">Ask a question</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>
+          &copy; 2026 NetLearn, a Computer Networking Learning Website. Quick links: <a
+          href="menu.html">Lessons</a> | <a href="gallery.html">Diagrams</a> | <a
+          href="contact.html">Contact</a>
+        </p>
+      </div>
+    </footer>
+    <button id="top" aria-label="Scroll to top">&#8593;</button>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Contact | NetLearn</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="logo" href="index.html">NetLearn</a>
+        <button id="burger" aria-label="Open menu">&#9776;</button>
+        <nav class="nav">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="menu.html">Lessons</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section>
+        <div class="wrap">
+          <h2>Contact us</h2>
+          <div class="two">
+            <div>
+              <div class="card">
+                <h3>Get in touch</h3>
+                <p>
+                  Email: hello@netlearn.example<br>Phone: +1 555 013 2040<br>Hours: Monday to Friday, 9:00
+                  to 17:00
+                </p>
+                <p>Visit: 24 Network Lane, Suite 5, Springfield</p>
+              </div>
+              <div class="map">Map placeholder: 24 Network Lane</div>
+            </div>
+            <form id="form" class="card" novalidate>
+              <h3>Send an inquiry</h3>
+              <label for="n">Full name</label>
+              <input id="n" name="name" autocomplete="name">
+              <span class="err"></span>
+              <label for="e">Email</label>
+              <input id="e" name="email" type="email" autocomplete="email">
+              <span class="err"></span>
+              <label for="t">Topic</label>
+              <select id="t" name="topic">
+                <option value="">Select a topic</option>
+                <option>Lesson question</option>
+                <option>Topic suggestion</option>
+                <option>Report a mistake</option>
+              </select>
+              <span class="err"></span>
+              <label for="m">Message</label>
+              <textarea id="m" name="message" rows="5"></textarea>
+              <span class="err"></span>
+              <button class="btn" type="submit">Send message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="lb" id="popup">
+      <div class="box">
+        <h3>Message sent</h3>
+        <p>
+          Thank you for contacting NetLearn. We will reply to your email within two working days.
+        </p>
+        <button class="btn" id="close" type="button">Close</button>
+      </div>
+    </div>
+    <footer>
+      <div class="wrap">
+        <p>
+          &copy; 2026 NetLearn, a Computer Networking Learning Website. Quick links: <a
+          href="menu.html">Lessons</a> | <a href="gallery.html">Diagrams</a> | <a
+          href="contact.html">Contact</a>
+        </p>
+      </div>
+    </footer>
+    <button id="top" aria-label="Scroll to top">&#8593;</button>
+    <script src="script.js"></script>
+  </body>
+</html>
